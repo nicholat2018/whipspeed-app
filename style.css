@@ -1,9 +1,9 @@
 *{box-sizing:border-box}
 body{margin:0;color:#211634;background:#f8f5ff;font:1.06rem/1.6 system-ui,sans-serif}
-header,main,footer{width:min(1090px,90%);margin:auto}
-header,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:1.2rem;flex-wrap:wrap}
-header,footer{padding:1.55rem 0}
-footer{border-top:1px solid #d8cfee;font-size:.92rem;margin-top:3rem}
+header,main{width:min(1090px,90%);margin:auto}
+header,nav{display:flex;align-items:center;justify-content:space-between;gap:1.2rem;flex-wrap:wrap}
+header{padding:1.55rem 0}
+main{padding-bottom:3rem}
 a{color:#5932c5;font-weight:650;text-underline-offset:4px}
 header a{text-decoration:none}
 a:hover{text-decoration:underline}
@@ -25,4 +25,4 @@ svg{width:100%;height:auto}
 .help h1{font-size:clamp(2.3rem,5vw,3.8rem)}
 details{padding:1em 0;border-bottom:1px solid #d8cfee}
 summary{font-weight:700;cursor:pointer}
-@media(max-width:760px){.hero,.steps{grid-template-columns:1fr;gap:1rem}.hero{padding:8%}.hero svg{max-width:22rem;justify-self:center}header,footer,nav{gap:.8rem}header{font-size:.94rem}}
+@media(max-width:760px){.hero,.steps{grid-template-columns:1fr;gap:1rem}.hero{padding:8%}.hero svg{max-width:22rem;justify-self:center}header,nav{gap:.8rem}header{font-size:.94rem}}
