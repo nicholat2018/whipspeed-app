@@ -26,3 +26,4 @@ svg{width:100%;height:auto}
 details{padding:1em 0;border-bottom:1px solid #d8cfee}
 summary{font-weight:700;cursor:pointer}
 @media(max-width:760px){.hero,.steps{grid-template-columns:1fr;gap:1rem}.hero{padding:8%}.hero svg{max-width:22rem;justify-self:center}header,nav{gap:.8rem}header{font-size:.94rem}}
+header nav{margin-left:auto}nav [aria-current="page"]{text-decoration:underline;text-decoration-thickness:2px}
