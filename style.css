@@ -14,6 +14,7 @@ h1{font-size:clamp(2.3rem,5.35vw,4.6rem);font-weight:850}
 h2{font-size:clamp(1.7rem,3vw,2.25rem);margin-top:1.5em}
 h3{font-size:1.3rem}
 .hero p{color:#e3dcf7;max-width:32em}
+.hero p a{color:#f8f5ff}
 .kicker{font-size:.78rem;text-transform:uppercase;font-weight:800;letter-spacing:.12em;color:#5b34c3}
 .hero .kicker,.hero em{color:#e0f233}
 .cta{display:inline-block;background:#ff8176;color:#211536;border-radius:2em;padding:.7em 1.3em;margin-top:.6rem}
